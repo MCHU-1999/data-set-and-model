@@ -1,0 +1,43 @@
+{
+    "github.copilot.enable": {
+        "*": false
+    },
+    "editor.inlineSuggest.enabled": false,
+    "workbench.editor.empty.hint": "hidden",
+    "workbench.colorTheme": "Quiet Light",
+        "workbench.editorAssociations": {
+        "*.pdf": "latex-workshop-pdf-hook"
+    },
+    "latex-workshop.latex.recipe.default": "pdflatex",
+    "latex-workshop.latex.recipes": [
+        {
+            "name": "pdflatex",
+            "tools": [
+                "pdflatex"
+            ]
+        },
+        {
+            "name": "pdflatex ➞ bibtex ➞ pdflatex×2",
+            "tools": [
+                "pdflatex",
+                "bibtex",
+                "pdflatex",
+                "pdflatex"
+            ]
+        }
+    ],
+    "files.exclude": {
+        "**/.aux": true,
+        "**/*.aux": true,
+        "**/*.bbl": true,
+        "**/*.bcf": true,
+        "**/*.blg": true,
+        "**/*.log": true,
+        "**/*.lot": true,
+        "**/*.lof": true,
+        "**/*.out": true,
+        "**/*.run.xml": true,
+        "**/*.toc": true,
+        "**/*.synctex.gz": true
+    },
+}
